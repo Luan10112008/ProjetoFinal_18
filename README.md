@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # UrbanCheck
 
 Aplicativo de cidadania para registrar problemas urbanos com fotografia e localização. A interface usa React, TypeScript e Tailwind CSS v4. O mesmo projeto roda no navegador e no Android com Capacitor 7.
@@ -173,3 +174,6 @@ As telas de demonstração não são comprovantes de gravação na nuvem. Oculte
 ## Créditos visuais
 
 Ilustração da cidade gerada para o UrbanCheck. Fotografias demonstrativas do Pexels: [pavimentação, Zülfü Demir](https://www.pexels.com/photo/damaged-asphalt-road-20518249/), [iluminação, Muhammed Hanefi](https://www.pexels.com/photo/street-lamp-at-dusk-with-a-scenic-sky-38086003/) e [limpeza urbana, Mike Bird](https://www.pexels.com/photo/a-pile-of-trash-in-an-urban-area-6316243/). Ícones Lucide, fonte DM Sans e cartografia OpenStreetMap com atribuição no mapa.
+=======
+# ProjetoFinal_18
+>>>>>>> fb97f7b5da20230611d67b599310d72708eb0216
